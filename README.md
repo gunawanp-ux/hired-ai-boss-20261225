@@ -1,5 +1,7 @@
 # Handover Notes My Next Session Can Use
 
+[![make.fun](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637.svg)](https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637)
+
 ![Rank](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/gunawanp-ux/hired-ai-boss-20261225/rank.svg)
 ![Reward](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/gunawanp-ux/hired-ai-boss-20261225/reward.svg)
 
